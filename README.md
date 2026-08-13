@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 ﻿# GitHub PR Review Bot
 
 An automated pull request review bot built with FastAPI, PyGithub, and the Anthropic Claude API. It receives GitHub pull request webhooks, fetches changed-file patches, asks Claude to review the diff, and posts the review back to the PR as a Markdown comment.
@@ -208,3 +209,6 @@ This project includes `render.yaml` for Render's free tier.
 - `app/auth.py`: The new token validation path does not handle expired tokens. Add an explicit expiration check and a test for expired credentials.
 - `api/users.py`: Consider validating the request payload before writing to the database to avoid inconsistent user records.
 ```
+=======
+# ai-pr-review-bot
+>>>>>>> 65f676d220439bbfd9bd5dca504eba5ea3ffa94f
